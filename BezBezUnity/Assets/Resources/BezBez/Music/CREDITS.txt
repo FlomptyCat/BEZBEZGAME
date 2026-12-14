@@ -1,0 +1,5 @@
+Music (CC0 / public domain, from OpenGameArt.org):
+- DizzyRacing.ogg: "Dizzy Racing" by Zane Little Music - https://opengameart.org/content/dizzy-racing
+- PixelSprinterLoop.ogg: "Pixel Sprinter" (loop) by Zane Little Music - https://opengameart.org/content/pixel-sprinter
+
+Sound effects in ../Sfx were synthesized for BezBez (square/triangle/noise chip sounds).
